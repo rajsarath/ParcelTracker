@@ -3,3 +3,13 @@
 ################################################################################
 
 /.vs/slnx.sqlite
+/.vs
+/ApiGateway/obj
+/BFF/obj
+/BFF/BFF.csproj.user
+/CourierService/obj
+*.user
+/NotificationService/obj
+/OrderService/obj
+/SharedKernel/obj
+/TrackingService/obj

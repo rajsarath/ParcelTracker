@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" Id="cf8ec7b8-77c3-4cc4-b1e6-37bbdeee9d1b" />
+  <Project Path="BFF/BFF.csproj" Id="1893ed1e-013c-44d1-b1ee-c731955e5675" />
+  <Project Path="CourierService/CourierService.csproj" Id="e6528684-804c-4b7e-bcfa-6b4db9407b9e" />
+  <Project Path="NotificationService/NotificationService.csproj" Id="193aa2c8-6da1-412a-8f8d-99afa0a34018" />
+  <Project Path="OrderService/OrderService.csproj" Id="e880198c-20b3-476e-91cb-d2ceee0dc8da" />
+  <Project Path="SharedKernel/SharedKernel.csproj" Id="f52d9ad3-c88b-4db7-b647-8387bfe2ee6f" />
+  <Project Path="TrackingService/TrackingService.csproj" Id="943357a1-3995-43c0-95bf-3718bbbd010c" />
+</Solution>
