@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
   <Project Path="ApiGateway/ApiGateway.csproj" Id="cf8ec7b8-77c3-4cc4-b1e6-37bbdeee9d1b" />
   <Project Path="BFF/BFF.csproj" Id="1893ed1e-013c-44d1-b1ee-c731955e5675" />
   <Project Path="CourierService/CourierService.csproj" Id="e6528684-804c-4b7e-bcfa-6b4db9407b9e" />
